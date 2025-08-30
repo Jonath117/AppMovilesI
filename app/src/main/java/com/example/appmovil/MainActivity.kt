@@ -35,7 +35,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "\n  \n Hola $name! \n Aplicaciones Moviles",
+        text = "\n  \n Hola $name! \n Aplicaciones Moviles ",
         textAlign = TextAlign.Center,
         modifier = Modifier.fillMaxWidth()
     )
